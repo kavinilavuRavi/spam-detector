@@ -127,7 +127,7 @@ Developed a machine learning-based web application using Flask and Scikit-learn 
 
 ## 👩‍💻 Author
 
-**Kavi Nilavu**
+R.Kavinilavu
 
 ---
 
