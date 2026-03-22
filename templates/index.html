@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Fake SMS Detector</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📱 Fake SMS Detector</h1>
+
+<p>Paste message and detect spam</p>
+
+<form action="/predict" method="post">
+
+<textarea name="message" placeholder="Enter message here..." required></textarea>
+
+<br>
+
+<button type="submit">Detect</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+<h2>{{prediction}}</h2>
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>
